@@ -60,7 +60,7 @@ ex)
 <br>
 
 ## 메인
-### Get /main
+### GET /main
 - Request
 ```
 ```
