@@ -1,60 +1,53 @@
 ## 회원가입/로그인
-### POST /sign-in
+### POST /user/sign-in
 - Request
-```
-```
+    ```
+    {
+        "uid": "string"
+    }
+    ```
 - Response
     - Success
     ```
     ex)
     {
-       "id": 1,
-       "email": "abc@naver.com",
-       "characterName": "abcd",
-       "height": 130,
-       "weight": 30,
-       "gender": 1
+        "id": 1,
+        "email": "abc@naver.com",
+        "characterName": "abcd",
+        "height": 130,
+        "weight": 30,
+        "gender": 1
     }
     ```
     - Fail  
-    캐릭터 등록 페이지로 이동, /register로 요쳥
+    캐릭터 등록 페이지로 이동, /user/sign-up 으로 요쳥
     ```
-    {
-        statusCode : 204
-    }
+    statusCode : 204
     ```
 <br>
 
-## 캐릭터 생성
-### POST /register
+## 회원가입 + 캐릭터생성
+### POST /user/sign-up
 - Request
-```
-ex)
-{
- "characterName": "string",
- "email": "string",
- "gender": 0,
- "height": 0,
- "weight": 0
-}
-```
+    ```
+    ex)
+    {
+        "characterName": "string",
+        "email": "string",
+        "gender": 0,
+        "height": 0,
+        "weight": 0
+    }
+    ```
 - Response
     - Success
     ```
-    {
-       "id": 1,
-       "email": "def@mail.com",
-       "characterName": "abcd",
-       "height": 160,
-       "weight": 50,
-       "gender": 1
-    }
+    statusCode : 204
     ```
     - Fail
+    이미 회원인 경우
     ```
-    {
-        "statusCode" : 204
-    }
+    statusCode : 500
     ```
 
 <br>
@@ -62,13 +55,18 @@ ex)
 ## 메인
 ### GET /main
 - Request
-```
-```
+    ```
+    ?uid=abcd1234567
+    ```
 - Response
     - Success
     ```
     {
-        
+        "characterName" : "pixtus",
+        "exp" : "0",
+        "nextExp" : "3000",
+        "date": "2019-07-12",
+        "workouts" : []
     }
     ```
     - Fail
@@ -87,6 +85,11 @@ ex)
     ex)
     [
        {
+           "exerciseId": 1,
+           "name": "걷기",
+           "kcal": 100
+       },
+       {
            "id": 2,
            "name": "축구",
            "kcal": 100
@@ -102,16 +105,21 @@ ex)
 <br>
 
 ## 운동 완료하기
-### POST /
+### POST /workout
 - Request
-```
-{
-    
-}
-```
+    ```
+    {
+        "exerciseId": "2",
+        "time": "2",
+        "uid": "abcd1234567"
+    }
+    ```
 - Response
     - Success
     ```
+    {
+        "exp": "200"
+    }
     ```
     - Fail
     ```
@@ -119,14 +127,27 @@ ex)
 
 <br>
 
-##
-### 
+## 운동 히스토리
+### GET /workout/history
 - Request
-```
-```
+    ```
+    ?uid=abcd1234567&prevWeek=0
+    ```
 - Response
     - Success
     ```
+    [
+        {
+            "date" : "20190708",
+            "exerciseName" : "걷기",
+            "totalKcal" : "400"
+        },
+        {
+            "date" : "20190711",
+            "exerciseName" : "자전거",
+            "totalKcal" : "200"
+        }
+    ]
     ```
     - Fail
     ```
@@ -134,15 +155,22 @@ ex)
 
 <br>
 
-## 
-### 
+## 하루에 몇 끼 먹었는지
+### POST /meal
 - Request
-```
-```
+    ```
+    {
+        "mealCnt": 2,
+        "uid": "abcd1234567"
+    }
+    ```
 - Response
     - Success
     ```
+    statusCode : 204
     ```
     - Fail
+    유저 정보 없는 경우
     ```
+    statusCode : 500
     ```
