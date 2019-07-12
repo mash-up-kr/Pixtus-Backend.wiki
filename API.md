@@ -124,7 +124,7 @@
 
 ## 운동 완료하기
 ### POST /workout
-- Request
+- Request Body
     ```
     {
         "exerciseId": "2",
@@ -151,7 +151,7 @@
 
 ## 운동 히스토리
 ### GET /workout/history
-- Request
+- Request Param
     ```
     uid : string
     prevWeek : int (없을 경우 현재 주)
@@ -178,7 +178,7 @@
 
 ## 하루에 몇 끼 먹었는지
 ### POST /meal
-- Request
+- Request Body
     ```
     {
         "mealCnt": 2,
