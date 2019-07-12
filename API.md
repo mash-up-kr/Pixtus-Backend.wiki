@@ -9,6 +9,7 @@
 - Response
     - Success
     ```
+    statusCode : 200
     ex)
     {
         "id": 1,
@@ -61,18 +62,25 @@
 - Response
     - Success
     ```
+    statusCode : 200
+    ex)
     {
-        "characterName" : "pixtus",
-        "exp" : "0",
-        "nextExp" : "3000",
+        "characterName": "pixtus",
+        "exp": 1200,
+        "nextExp": 3000,
         "date": "2019-07-12",
-        "workouts" : []
+        "workouts": [
+            {
+                "exerciseName": "축구",
+                "totalKcal": 400
+            }
+        ]
     }
     ```
-    - Fail
+    - Fail  
+    없는 유저일 경우
     ```
-    {
-    }
+    statusCode : 500
     ```
 
 <br>
@@ -82,6 +90,7 @@
 - Response
     - Success
     ```
+    statusCode : 200
     ex)
     [
        {
@@ -117,11 +126,14 @@
 - Response
     - Success
     ```
+    statusCode : 200
+    ex)  
     {
-        "exp": "200"
+        "exp": 200
     }
     ```
-    - Fail
+    - Fail  
+    없는 유저일 때
     ```
     statusCode : 500
     ```
@@ -137,6 +149,7 @@
 - Response
     - Success
     ```
+    statusCode : 200
     [
         {
             "date" : "20190708",
