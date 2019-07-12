@@ -44,7 +44,7 @@
     ```
     statusCode : 204
     ```
-    - Fail
+    - Fail  
     이미 회원인 경우
     ```
     statusCode : 500
@@ -123,6 +123,7 @@
     ```
     - Fail
     ```
+    statusCode : 500
     ```
 
 <br>
@@ -149,9 +150,6 @@
         }
     ]
     ```
-    - Fail
-    ```
-    ```
 
 <br>
 
@@ -169,7 +167,7 @@
     ```
     statusCode : 204
     ```
-    - Fail
+    - Fail  
     유저 정보 없는 경우
     ```
     statusCode : 500
