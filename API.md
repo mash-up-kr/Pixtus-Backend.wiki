@@ -1,6 +1,6 @@
 ## 회원가입/로그인
 ### POST /user/sign-in
-- Request
+- Request Body
     ```
     {
         "uid": "string"
@@ -12,12 +12,20 @@
     statusCode : 200
     ex)
     {
-        "id": 1,
-        "email": "abc@naver.com",
-        "characterName": "abcd",
-        "height": 130,
-        "weight": 30,
-        "gender": 1
+        "characterName": "케릭터 이름",
+        "exp": 2300,
+        "nextExp": 3000,
+        "date": "2019-07-12",
+        "workouts": [
+            {
+                "exerciseName": "축구",
+                "totalKcal": 1200
+            },
+            {
+                "exerciseName": "걷기",
+                "totalKcal": 1800
+            }
+        ]
     }
     ```
     - Fail  
@@ -29,13 +37,14 @@
 
 ## 회원가입 + 캐릭터생성
 ### POST /user/sign-up
-- Request
+- Request Body
     ```
-    ex)
     {
+        "uid" : "string",
         "characterName": "string",
-        "email": "string",
-        "gender": 0,
+        "email" : "string",
+        "name" : "string",
+        "gender": "string", (남자는 "M", 여자는 "W")
         "height": 0,
         "weight": 0
     }
@@ -55,9 +64,9 @@
 
 ## 메인
 ### GET /main
-- Request
+- Request Param
     ```
-    ?uid=abcd1234567
+    uid : string
     ```
 - Response
     - Success
@@ -144,7 +153,8 @@
 ### GET /workout/history
 - Request
     ```
-    ?uid=abcd1234567&prevWeek=0
+    uid : string
+    prevWeek : int (없을 경우 현재 주)
     ```
 - Response
     - Success
