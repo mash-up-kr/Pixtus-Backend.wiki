@@ -96,18 +96,13 @@
 <br>
 
 ## 운동리스트
-### GET /excercises
+### GET /exercises
 - Response
     - Success
     ```
     statusCode : 200
     ex)
     [
-       {
-           "exerciseId": 1,
-           "name": "걷기",
-           "kcal": 100
-       },
        {
            "id": 2,
            "name": "축구",
