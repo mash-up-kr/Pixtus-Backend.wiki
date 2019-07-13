@@ -104,12 +104,12 @@
     ex)
     [
        {
-           "id": 2,
+           "exercieId": 2,
            "name": "축구",
            "kcal": 100
        },
        {
-           "id": 3,
+           "exerciseId": 3,
            "name": "자전거",
            "kcal": 100
        }
