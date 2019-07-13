@@ -75,6 +75,7 @@
     ex)
     {
         "characterName": "pixtus",
+        "level": 1,
         "exp": 1200,
         "nextExp": 3000,
         "date": "2019-07-12",
