@@ -3,7 +3,9 @@
 - Request Body
     ```
     {
-        "uid": "string"
+        "uid": "string",
+        "name": "string",
+        "email": "string"
     }
     ```
 - Response
@@ -12,7 +14,7 @@
     statusCode : 200
     ex)
     {
-        "characterName": "케릭터 이름",
+        "characterName": "캐릭터 이름",
         "exp": 2300,
         "nextExp": 3000,
         "date": "2019-07-12",
