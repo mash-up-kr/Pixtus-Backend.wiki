@@ -66,10 +66,6 @@
 
 ## 메인
 ### GET /main
-- Request Param
-    ```
-    uid : string
-    ```
 - Response
     - Success
     ```
@@ -127,7 +123,6 @@
     {
         "exerciseId": "2",
         "time": "2",
-        "uid": "abcd1234567"
     }
     ```
 - Response
@@ -147,29 +142,37 @@
 
 <br>
 
-## 운동 히스토리
-### GET /workout/history
+## 히스토리
+### GET /history
 - Request Param
     ```
-    uid : string
     prevWeek : int (없을 경우 현재 주)
     ```
 - Response
     - Success
     ```
     statusCode : 200
-    [
-        {
-            "date" : "20190708",
-            "exerciseName" : "걷기",
-            "totalKcal" : "400"
-        },
-        {
-            "date" : "20190711",
-            "exerciseName" : "자전거",
-            "totalKcal" : "200"
-        }
-    ]
+    {
+        "mealHistory": [
+            {
+                "date": "20190726",
+                "type": "B",
+                "kcal": 700
+            }
+        ],
+        "workoutHistory": [
+            {
+                "date": "20190726",
+                "exerciseName": "축구",
+                "totalKcal": 1800
+            },
+            {
+                "date": "20190726",
+                "exerciseName": "자전거",
+                "totalKcal": 1800
+            }
+        ]
+    }
     ```
 
 <br>
@@ -179,8 +182,7 @@
 - Request Body
     ```
     {
-        "mealCnt": 2,
-        "uid": "abcd1234567"
+        "mealCnt": 2
     }
     ```
 - Response
