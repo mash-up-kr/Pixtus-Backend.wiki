@@ -1,5 +1,5 @@
 ## Meal 등록하기
-- End point: /meal
+- End point: POST /meal
 - Request header
 
 | key | value |
