@@ -15,8 +15,13 @@ gender의 경우 남자(M), 여자(F)
   "gender": "M"
 }
 ```
+- Response
+- success
+    - Http status code: 204
 
-- Http status code: 204
+- fail
+    - Http status code: 500
+        - 아이디 중복
 
 ## 로그인
 - End point: POST /user/sign-in
