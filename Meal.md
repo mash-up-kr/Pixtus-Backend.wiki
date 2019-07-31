@@ -20,7 +20,3 @@
 
 - Http status code: 204
 - Response body
-```json
-{
-}
-```
