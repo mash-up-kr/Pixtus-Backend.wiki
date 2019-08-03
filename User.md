@@ -43,6 +43,8 @@ gender의 경우 남자(M), 여자(F)
 |:---:|:-----:|
 | Authorization | eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzd |
 
+**로그인 후 반환되는 토큰을 이후에 사용하지 않거나 잘못된 토큰 사용시 401에러 발생**
+
 
 - Response body
 ```json
