@@ -1,4 +1,4 @@
-## 회원가입
+## 회원가입(케릭터생성)
 - End point: POST /user/sign-up
 
 - Request body
