@@ -7,6 +7,7 @@
 | Authorization | eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzd |
 
 - Response body
+    - Http status code: 200
 ```json
 [
     {
