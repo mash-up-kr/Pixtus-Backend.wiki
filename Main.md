@@ -18,11 +18,11 @@
     "workouts" : [
         {
             "exerciseName" : "축구",
-            "totalKcal" : 1600,
+            "totalKcal" : 1600
         },
         {
             "exerciseName" : "걷기",
-            "totalKcal" : 2500,
+            "totalKcal" : 2500
         }
     ]
 }
