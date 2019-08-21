@@ -11,7 +11,7 @@
 ```json
 {
   "exerciseId": 3,
-  "time": 630
+  "amount": 630
 }
 ```
 
