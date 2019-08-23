@@ -19,7 +19,7 @@
     {
         "exerciseId" : 3,
         "name" : "자전거",
-        "measure" : 8
+        "measure" : 8,
         "type" : "T"
     }
 ]
