@@ -13,12 +13,14 @@
     {
         "exerciseId" : 2,
         "name" : "축구",
-        "kcal" : 10
+        "measure" : 10,
+        "type" : "T"
     },
     {
         "exerciseId" : 3,
         "name" : "자전거",
-        "kcal" : 8
+        "measure" : 8
+        "type" : "T"
     }
 ]
 ```
