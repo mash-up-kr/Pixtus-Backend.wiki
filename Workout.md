@@ -19,7 +19,9 @@
     - Http status code: 200
 ```json
 {
-    "exp" : 80
+    "exp" : 80,
+    "currExp" : 2500,
+    "nextExp" : 3000
 }
 ```
 
